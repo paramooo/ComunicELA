@@ -5,17 +5,18 @@
   <p>
     <img src="https://img.shields.io/badge/Python-3.10%20%7C%203.11%20%7C%203.12-3776AB?logo=python&logoColor=white" alt="Python 3.10, 3.11 and 3.12">
     <img src="https://img.shields.io/badge/Platform-Windows-0078D4?logo=windows11&logoColor=white" alt="Windows platform">
-    <img src="https://img.shields.io/badge/License-GPLv3-3DA639" alt="GPLv3 licensed source code">
+    <a href="LICENSE"><img src="https://img.shields.io/badge/License-GPLv3-3DA639" alt="GPLv3 licensed source code"></a>
+    <a href="https://doi.org/10.5281/zenodo.24445141"><img src="https://zenodo.org/badge/DOI/10.5281/zenodo.24445141.svg" alt="DOI"></a>
   </p>
 </div>
 
 ## Overview
 
-ComunicELA is an augmentative and alternative communication (AAC) desktop application designed to provide an accessible means of interaction for people with motor or speech impairments. Using a conventional camera, it turns gaze direction and blinking into actions within a visual, pictogram-based interface.
+ComunicELA is an augmentative and alternative communication (AAC) desktop platform designed to provide an accessible means of interaction for people with motor or speech impairments. Using a conventional camera, it turns gaze direction and blinking into actions within a visual, pictogram-based interface.
 
 The system combines computer vision with a gaze-estimation model that can be retrained to suit individual needs. It enables navigation through communication boards, concept selection, message composition and speech output through Windows text-to-speech.
 
-The core application runs locally and does not rely on external services. Google Gemini can optionally transform selected words into a natural, grammatically correct sentence before passing it to the speech synthesiser. Communication boards are editable, allowing the vocabulary to be extended or adapted without modifying the source code.
+The core system runs locally and does not rely on external services. Google Gemini can optionally transform selected words into a natural, grammatically correct sentence before passing it to the speech synthesiser. Communication boards are editable, allowing the vocabulary to be extended or adapted without modifying the source code.
 
 The complete analysis, design, implementation and evaluation of the system are available in the [ComunicELA technical report](ComunicELA.pdf).
 
@@ -62,7 +63,7 @@ python -m pip install --upgrade pip
 python -m pip install -r requirements.txt
 ```
 
-3. Start the application:
+3. Start:
 
 ```powershell
 python main.py
@@ -72,7 +73,7 @@ python main.py
 
 ## Optional Gemini configuration
 
-ComunicELA can use Google Gemini to convert a sequence of selected words into a more natural sentence before it is spoken. This integration is optional. Without an API key, the rest of the application continues to work normally.
+ComunicELA can use Google Gemini to convert a sequence of selected words into a more natural sentence before it is spoken. This integration is optional. Without an API key, the rest of the platform continues to work normally.
 
 ### Obtain an API key
 
@@ -86,7 +87,7 @@ Generate a key in [Google AI Studio](https://aistudio.google.com/app/apikey).
 4. Under **User variables**, select **New**.
 5. Enter `GOOGLE_API_KEY` as the variable name.
 6. Paste the API key as its value and save the changes.
-7. Close and reopen the application.
+7. Close and reopen.
 
 ---
 
